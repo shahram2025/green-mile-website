@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GREEN MILE</title>
+<meta name="description" content="Accelerating Human Empowerment for a Sustainable Future">
+<meta name="theme-color" content="#101a16">
+<link rel="icon" href="data:,">
+<link rel="preload" as="image" href="assets/hero.webp" type="image/webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top" id="top">
+  <a class="top__brand" href="#home" data-brand>GREEN MILE</a>
+  <nav class="top__nav" id="nav" aria-label="Main">
+    <a href="#home" data-i18n="nav_home"></a><a href="#about" data-i18n="nav_about"></a><a href="#voices" data-i18n="nav_voices"></a>
+    <a href="#supporters" data-i18n="nav_supporters"></a><a href="#projects" data-i18n="nav_projects"></a><a href="#join" data-i18n="nav_join"></a>
+  </nav>
+  <select class="top__lang" id="lang" data-i18n-aria="language"></select>
+  <button class="top__burger" id="burger" type="button" aria-expanded="false" aria-controls="nav" data-i18n-aria="menu"><span></span><span></span><span></span></button>
+</header>
+
+<section class="hero" id="home">
+  <picture class="hero__bg"><source srcset="assets/hero.webp" type="image/webp"><img src="assets/hero.jpg" alt="" fetchpriority="high" decoding="async"></picture>
+  <div class="hero__text">
+    <h1 class="brand" data-brand>GREEN MILE</h1>
+    <p class="mission" data-i18n="mission"></p>
+  </div>
+  <a class="hero__scroll" href="#leader" aria-label="Scroll"><i></i></a>
+</section>
+
+<main>
+<section class="sec sec--light" id="leader" aria-labelledby="leader-t">
+  <div class="wrap leader">
+    <figure class="portrait"><img id="leader-photo" alt="" hidden></figure>
+    <div class="leader__body">
+      <p class="eyebrow" id="leader-t" data-i18n="leaderTitle"></p>
+      <h2 class="slot slot--name" data-leader="name"></h2>
+      <p class="slot slot--line" data-leader="title"></p>
+      <p class="slot slot--block" data-leader="bio"></p>
+      <blockquote class="slot slot--quote" data-leader="message"></blockquote>
+      <p class="pending" id="leader-pending" data-i18n="leaderPending"></p>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--dark" id="about" aria-labelledby="about-t">
+  <div class="wrap center">
+    <h2 id="about-t" data-i18n="aboutTitle"></h2>
+    <p class="lead" data-i18n="aboutText"></p>
+    <p class="cd__label" data-i18n="countdownLabel"></p>
+    <div class="cd" id="cd" role="timer">
+      <div><b data-unit="years">–</b><span data-i18n="years"></span></div>
+      <div><b data-unit="months">–</b><span data-i18n="months"></span></div>
+      <div><b data-unit="days">–</b><span data-i18n="days"></span></div>
+    </div>
+    <p class="cd__extra"><span data-unit="hours">–</span> <span data-i18n="hours"></span></p>
+    <p class="cd__note" id="cd-note" hidden></p>
+    <p class="announce"><span data-i18n="announcePre"></span><strong data-i18n="announceHl"></strong><span data-i18n="announcePost"></span></p>
+  </div>
+</section>
+
+<section class="sec sec--light" id="voices" aria-labelledby="voices-t">
+  <div class="wrap"><h2 id="voices-t" data-i18n="voicesTitle"></h2></div>
+  <div class="strip strip--voices"><div class="strip__track" id="voices-track"></div></div>
+</section>
+
+<section class="sec sec--ink" id="supporters" aria-labelledby="sup-t">
+  <div class="wrap"><h2 id="sup-t" data-i18n="supportersTitle"></h2></div>
+  <div class="strip strip--sup"><div class="strip__track strip__track--rev" id="sup-track"></div></div>
+</section>
+
+<section class="sec sec--light" id="projects" aria-labelledby="pj-t">
+  <div class="wrap">
+    <h2 id="pj-t" data-i18n="projectsTitle"></h2>
+    <p class="sub" data-i18n="projectsSub"></p>
+    <div class="filters" id="filters" role="group"></div>
+    <div class="grid" id="grid"></div>
+    <p class="empty" id="empty" data-i18n="empty" hidden></p>
+  </div>
+</section>
+
+<section class="sec sec--join" id="join" aria-labelledby="join-t">
+  <div class="wrap center">
+    <h2 id="join-t" data-i18n="joinTitle"></h2>
+    <p class="lead" data-i18n="joinText"></p>
+    <ul class="roles" id="roles"></ul>
+    <a class="cta" id="cta" href="#join" hidden data-i18n="joinCta"></a>
+    <p class="pending" id="cta-pending" data-i18n="joinPending"></p>
+  </div>
+</section>
+</main>
+
+<footer class="foot">© <span dir="ltr" data-brand>GREEN MILE</span></footer>
+
+<script src="config.js"></script>
+<script src="projects.js"></script>
+<script src="translations.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
